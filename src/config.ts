@@ -8,7 +8,7 @@ import type {
 import { LinkPreset } from "./types/config";
 
 export const siteConfig: SiteConfig = {
-	title: "Exocista",
+	title: "Exorcista",
 	subtitle: "Demo Site",
 	lang: "en", // Language code, e.g. 'en', 'zh_CN', 'ja', etc.
 	themeColor: {
@@ -54,7 +54,7 @@ export const navBarConfig: NavBarConfig = {
 
 export const profileConfig: ProfileConfig = {
 	avatar: "assets/images/avatar.png", // Relative to the /src directory. Relative to the /public directory if it starts with '/'
-	name: "Exocista",
+	name: "Exorcista",
 	bio: "CyberSecurity",
 	links: [
 		{
@@ -65,9 +65,9 @@ export const profileConfig: ProfileConfig = {
 			url: "https://x.com/QingY4855",
 		},
 		{
-			name: "Steam",
+			name: "Threads",
 			icon: "fa6-brands:steam",
-			url: "https://store.steampowered.com",
+			url: "https://www.threads.com/@zwjwkc._.veuvt",
 		},
 		{
 			name: "GitHub",
