@@ -4,7 +4,7 @@ published: 2026-12-16
 description: 一次日常對話意外聯想到的釣魚攻擊分析
 tags: [資安, 社交工程, Phishing]
 category: 資安筆記
-draft: false
+draft: True
 ---
 
 ## 概要
