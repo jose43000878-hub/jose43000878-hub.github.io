@@ -58,16 +58,16 @@ export const profileConfig: ProfileConfig = {
 	bio: "CyberSecurity",
 	links: [
 		{
-			name: "Twitter",
-			icon: "fa6-brands:twitter", // Visit https://icones.js.org/ for icon codes
+			name: "X",
+			icon: "fa6-brands:x-twitter", // Visit https://icones.js.org/ for icon codes
 			// You will need to install the corresponding icon set if it's not already included
 			// `pnpm add @iconify-json/<icon-set-name>`
 			url: "https://x.com/QingY4855",
 		},
 		{
 			name: "Threads",
-			icon: "fa6-brands:steam",
-			url: "https://www.threads.com/@zwjwkc._.veuvt",
+			icon: "fa6-brands:threads",
+			url: "https://www.threads.com/@quokkaredfield",
 		},
 		{
 			name: "GitHub",
